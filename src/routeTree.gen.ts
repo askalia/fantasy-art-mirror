@@ -9,38 +9,148 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as MonHistoireRouteImport } from './routes/mon-histoire'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as BoutiqueEtCommandesRouteImport } from './routes/boutique-et-commandes'
+import { Route as ActualitesRouteImport } from './routes/actualites'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as GalerieSlugRouteImport } from './routes/galerie.$slug'
+import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 
+const MonHistoireRoute = MonHistoireRouteImport.update({
+  id: '/mon-histoire',
+  path: '/mon-histoire',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BoutiqueEtCommandesRoute = BoutiqueEtCommandesRouteImport.update({
+  id: '/boutique-et-commandes',
+  path: '/boutique-et-commandes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ActualitesRoute = ActualitesRouteImport.update({
+  id: '/actualites',
+  path: '/actualites',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GalerieSlugRoute = GalerieSlugRouteImport.update({
+  id: '/galerie/$slug',
+  path: '/galerie/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog/$slug',
+  path: '/blog/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/actualites': typeof ActualitesRoute
+  '/boutique-et-commandes': typeof BoutiqueEtCommandesRoute
+  '/contact': typeof ContactRoute
+  '/mon-histoire': typeof MonHistoireRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/galerie/$slug': typeof GalerieSlugRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/actualites': typeof ActualitesRoute
+  '/boutique-et-commandes': typeof BoutiqueEtCommandesRoute
+  '/contact': typeof ContactRoute
+  '/mon-histoire': typeof MonHistoireRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/galerie/$slug': typeof GalerieSlugRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/actualites': typeof ActualitesRoute
+  '/boutique-et-commandes': typeof BoutiqueEtCommandesRoute
+  '/contact': typeof ContactRoute
+  '/mon-histoire': typeof MonHistoireRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/galerie/$slug': typeof GalerieSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/actualites'
+    | '/boutique-et-commandes'
+    | '/contact'
+    | '/mon-histoire'
+    | '/blog/$slug'
+    | '/galerie/$slug'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/actualites'
+    | '/boutique-et-commandes'
+    | '/contact'
+    | '/mon-histoire'
+    | '/blog/$slug'
+    | '/galerie/$slug'
+  id:
+    | '__root__'
+    | '/'
+    | '/actualites'
+    | '/boutique-et-commandes'
+    | '/contact'
+    | '/mon-histoire'
+    | '/blog/$slug'
+    | '/galerie/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ActualitesRoute: typeof ActualitesRoute
+  BoutiqueEtCommandesRoute: typeof BoutiqueEtCommandesRoute
+  ContactRoute: typeof ContactRoute
+  MonHistoireRoute: typeof MonHistoireRoute
+  BlogSlugRoute: typeof BlogSlugRoute
+  GalerieSlugRoute: typeof GalerieSlugRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/mon-histoire': {
+      id: '/mon-histoire'
+      path: '/mon-histoire'
+      fullPath: '/mon-histoire'
+      preLoaderRoute: typeof MonHistoireRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/boutique-et-commandes': {
+      id: '/boutique-et-commandes'
+      path: '/boutique-et-commandes'
+      fullPath: '/boutique-et-commandes'
+      preLoaderRoute: typeof BoutiqueEtCommandesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/actualites': {
+      id: '/actualites'
+      path: '/actualites'
+      fullPath: '/actualites'
+      preLoaderRoute: typeof ActualitesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -48,11 +158,31 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/galerie/$slug': {
+      id: '/galerie/$slug'
+      path: '/galerie/$slug'
+      fullPath: '/galerie/$slug'
+      preLoaderRoute: typeof GalerieSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/$slug': {
+      id: '/blog/$slug'
+      path: '/blog/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ActualitesRoute: ActualitesRoute,
+  BoutiqueEtCommandesRoute: BoutiqueEtCommandesRoute,
+  ContactRoute: ContactRoute,
+  MonHistoireRoute: MonHistoireRoute,
+  BlogSlugRoute: BlogSlugRoute,
+  GalerieSlugRoute: GalerieSlugRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
