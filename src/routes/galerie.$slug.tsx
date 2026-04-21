@@ -55,7 +55,7 @@ function CategoryPage() {
           {cat.subtitle && <p className="mt-3 text-[var(--ink)]/70 italic">{cat.subtitle}</p>}
         </header>
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 md:gap-6">
-          {cat.items.map((it, i) => (
+          {cat.items.map((it: typeof cat.items[number], i: number) => (
             <button
               key={i}
               onClick={() => setOpen(i)}
