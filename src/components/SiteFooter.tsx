@@ -1,4 +1,4 @@
-import { Facebook, Instagram } from "lucide-react";
+import { FacebookIcon as Facebook, InstagramIcon as Instagram } from "lucide-react";
 
 export function SiteFooter() {
   return (
@@ -7,8 +7,8 @@ export function SiteFooter() {
         <p className="font-script text-2xl text-[var(--ink)]">ValFantasy</p>
         <p>© 2023 ValFantasy — Aquarelles & illustrations</p>
         <div className="flex gap-3">
-          <a href="https://www.facebook.com/ValFantasyArt" target="_blank" rel="noreferrer" aria-label="Facebook" className="hover:text-[var(--teal)]"><Facebook size={18} /></a>
-          <a href="https://www.instagram.com/valfantasy.art/" target="_blank" rel="noreferrer" aria-label="Instagram" className="hover:text-[var(--rose)]"><Instagram size={18} /></a>
+          <a href="https://www.facebook.com/ValFantasyArt" target="_blank" rel="noreferrer" aria-label="FacebookIcon as Facebook" className="hover:text-[var(--teal)]"><Facebook size={18} /></a>
+          <a href="https://www.instagram.com/valfantasy.art/" target="_blank" rel="noreferrer" aria-label="InstagramIcon as Instagram" className="hover:text-[var(--rose)]"><Instagram size={18} /></a>
         </div>
       </div>
     </footer>

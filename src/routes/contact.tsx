@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { ContactForm } from "@/components/ContactForm";
-import { Facebook, Instagram, MapPin } from "lucide-react";
+import { FacebookIcon as Facebook, InstagramIcon as Instagram, MapPin } from "lucide-react";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -27,8 +27,8 @@ function ContactPage() {
         </header>
         <div className="flex flex-wrap justify-center gap-6 mb-10 text-[var(--ink)]/80">
           <span className="inline-flex items-center gap-2"><MapPin size={18} /> Les Matelles, Hérault (34)</span>
-          <a href="https://www.facebook.com/ValFantasyArt" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:text-[var(--teal)]"><Facebook size={18} /> Facebook</a>
-          <a href="https://www.instagram.com/valfantasy.art/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:text-[var(--rose)]"><Instagram size={18} /> Instagram</a>
+          <a href="https://www.facebook.com/ValFantasyArt" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:text-[var(--teal)]"><FacebookIcon as Facebook size={18} /> Facebook</a>
+          <a href="https://www.instagram.com/valfantasy.art/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:text-[var(--rose)]"><InstagramIcon as Instagram size={18} /> Instagram</a>
         </div>
         <ContactForm />
       </main>

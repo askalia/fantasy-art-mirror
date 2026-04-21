@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Facebook, Instagram, Menu, X } from "lucide-react";
+import { FacebookIcon as Facebook, InstagramIcon as Instagram, Menu, X } from "lucide-react";
 import { useState } from "react";
 
 const NAV = [
@@ -16,11 +16,11 @@ export function SiteHeader() {
     <header className="relative z-30">
       <div className="max-w-6xl mx-auto px-6 pt-6 pb-2 flex items-center justify-between">
         <div className="flex gap-3 text-[var(--ink)]/70">
-          <a href="https://www.facebook.com/ValFantasyArt" target="_blank" rel="noreferrer" aria-label="Facebook" className="hover:text-[var(--teal)] transition-colors">
-            <Facebook size={18} />
+          <a href="https://www.facebook.com/ValFantasyArt" target="_blank" rel="noreferrer" aria-label="FacebookIcon as Facebook" className="hover:text-[var(--teal)] transition-colors">
+            <FacebookIcon as Facebook size={18} />
           </a>
-          <a href="https://www.instagram.com/valfantasy.art/" target="_blank" rel="noreferrer" aria-label="Instagram" className="hover:text-[var(--rose)] transition-colors">
-            <Instagram size={18} />
+          <a href="https://www.instagram.com/valfantasy.art/" target="_blank" rel="noreferrer" aria-label="InstagramIcon as Instagram" className="hover:text-[var(--rose)] transition-colors">
+            <InstagramIcon as Instagram size={18} />
           </a>
         </div>
         <Link to="/" className="font-script text-5xl md:text-6xl text-[var(--ink)] leading-none">
