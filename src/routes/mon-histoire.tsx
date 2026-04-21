@@ -33,15 +33,25 @@ function HistoirePage() {
   return (
     <div className="min-h-screen flex flex-col">
       <SiteHeader />
-      <main className="flex-1 max-w-3xl mx-auto px-6 py-12 w-full">
+      <main className="flex-1 max-w-6xl mx-auto px-6 py-12 w-full">
         <header className="text-center mb-10">
           <p className="font-script text-4xl text-[var(--teal)]">Je m'appelle</p>
           <h1 className="font-serif text-5xl md:text-6xl text-[var(--ink)] mt-1">Valérie</h1>
           <p className="mt-4 text-[var(--ink)]/60 italic">Les Matelles, au pied du Pic Saint Loup</p>
         </header>
-        <article className="watercolor-card rounded-lg p-8 md:p-10 space-y-5 text-[var(--ink)]/85 leading-relaxed font-serif text-lg">
-          {PARAGRAPHS.map((p, i) => <p key={i}>{p}</p>)}
-        </article>
+        <div className="grid md:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] gap-8 items-start">
+          <div className="md:sticky md:top-24">
+            <img
+              src="https://web.archive.org/web/20260208102302/https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/1949086/790185_731182.jpg"
+              alt="Valérie, artiste aquarelliste au pied du Pic Saint Loup"
+              loading="lazy"
+              className="w-full h-auto rounded-lg shadow-[0_10px_40px_-20px_oklch(0.4_0.05_250/0.35)] border border-[oklch(0.85_0.02_250/0.4)]"
+            />
+          </div>
+          <article className="watercolor-card rounded-lg p-8 md:p-10 space-y-5 text-[var(--ink)]/85 leading-relaxed font-serif text-lg">
+            {PARAGRAPHS.map((p, i) => <p key={i}>{p}</p>)}
+          </article>
+        </div>
       </main>
       <SiteFooter />
     </div>
