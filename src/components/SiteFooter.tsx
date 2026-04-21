@@ -1,4 +1,4 @@
-import { FacebookIcon as Facebook, InstagramIcon as Instagram } from "lucide-react";
+import { FacebookIcon, InstagramIcon } from "@/components/SocialIcons";
 
 export function SiteFooter() {
   return (

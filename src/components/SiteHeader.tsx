@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
-import { FacebookIcon as Facebook, InstagramIcon as Instagram, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
+import { FacebookIcon, InstagramIcon } from "@/components/SocialIcons";
 import { useState } from "react";
 
 const NAV = [

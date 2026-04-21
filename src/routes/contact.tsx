@@ -2,7 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { ContactForm } from "@/components/ContactForm";
-import { FacebookIcon as Facebook, InstagramIcon as Instagram, MapPin } from "lucide-react";
+import { MapPin } from "lucide-react";
+import { FacebookIcon, InstagramIcon } from "@/components/SocialIcons";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
