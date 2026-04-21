@@ -7,7 +7,7 @@ import { categories } from "@/data/gallery";
 import { ChevronLeft } from "lucide-react";
 
 export const Route = createFileRoute("/galerie/$slug")({
-  loader: ({ params }) => {
+  loader: ({ params }): { cat: typeof categories[number] } => {
     const cat = categories.find(c => c.slug === params.slug);
     if (!cat) throw notFound();
     return { cat };
